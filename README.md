@@ -6,6 +6,8 @@ It is intended for merchants who want a fuller confirmation page and a place to 
 
 Product page: [kishansavaliya.com/magento-2-checkout-success.html](https://kishansavaliya.com/magento-2-checkout-success.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Replaces the default success page content through layout XML; the block is marked non-cacheable. The removal of the default blocks is applied only while the module is enabled in configuration.
@@ -159,7 +161,7 @@ The module creates no database tables. The configuration values under `panth_che
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-checkout-success.html](https://kishansavaliya.com/magento-2-checkout-success.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-checkout-success/issues)
 
