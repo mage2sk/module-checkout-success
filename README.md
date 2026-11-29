@@ -161,7 +161,7 @@ The module creates no database tables. The configuration values under `panth_che
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-checkout-success.html](https://kishansavaliya.com/magento-2-checkout-success.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-checkout-success/issues)
 
